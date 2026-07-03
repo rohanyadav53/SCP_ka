@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Read(//c/Users/RAO's/.claude/projects/C--inkotech/memory//**)",
+      "Bash(npm install *)",
+      "Bash(node index.js)",
+      "Read(//tmp/**)",
+      "Bash(xxd)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173/ -o /dev/null -w \"http=%{http_code}\\\\n\")",
+      "Bash(curl -s http://localhost:5173/api/health -w \"\\\\nhttp=%{http_code}\\\\n\")",
+      "Bash(echo '[]')",
+      "Read(//c/c/inkotech/server/data/**)",
+      "Bash(grep -iE \"\\\\.\\(png|jpg|jpeg|svg|webp\\)$\")",
+      "Bash(mkdir -p /c/inkotech/client/public && cp \"/c/Users/RAO's/Downloads/SCP.png\" /c/inkotech/client/public/logo.png && ls -la /c/inkotech/client/public/)",
+      "Bash(cd /c/inkotech/client && ls node_modules | grep -iE \"lucide|react-icons\" ; echo \"---magick---\"; which magick convert 2>/dev/null; echo \"---sharp---\"; ls node_modules | grep -i sharp 2>/dev/null; echo \"done\")",
+      "Bash(npm uninstall *)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
